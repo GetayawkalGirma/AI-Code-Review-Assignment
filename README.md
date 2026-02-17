@@ -58,6 +58,34 @@ Create `EXPLANATION.md` (max 250 words) containing:
 - **Why does your fix solve it?**
 - **One realistic case / edge case your tests still don’t cover**
 
+## How to Run
+
+### Run tests locally
+
+1. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+2. Run the test suite:
+   ```bash
+   npm test
+   ```
+
+### Run tests with Docker
+
+1. Build the Docker image:
+
+   ```bash
+   docker build -t ai-assignment
+   ```
+
+2. Run the tests in the container:
+   ```bash
+   docker run ai-assignment
+   ```
+
 ## Submission
 
 - Submit a public GitHub repository URL containing your solution to the Google form link provided.
